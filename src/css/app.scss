@@ -1,0 +1,18 @@
+$primary   : #1B5E20;
+$secondary : #E65100;
+$accent    : #00BCD4;
+$dark      : #1A1A2E;
+$dark-page : #16213E;
+
+.market-card {
+  transition: transform .2s, box-shadow .2s;
+  &:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,.18) !important; }
+}
+.positive { color: #2E7D32 !important; }
+.negative { color: #C62828 !important; }
+.badge-positive { background: rgba(46,125,50,.15); color: #2E7D32; border-radius: 6px; padding: 2px 8px; }
+.badge-negative { background: rgba(198,40,40,.15); color: #C62828; border-radius: 6px; padding: 2px 8px; }
+.rank-badge { font-weight: 700; font-size: 1.1rem; width: 32px; text-align: center; }
+.chart-container { border-radius: 12px; overflow: hidden; }
+.glow-green { box-shadow: 0 0 0 2px rgba(46,125,50,.4); }
+.glow-red   { box-shadow: 0 0 0 2px rgba(198,40,40,.4); }
